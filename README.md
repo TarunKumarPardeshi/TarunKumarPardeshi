@@ -141,6 +141,10 @@ I am an **AI Engineer & GenAI Systems Architect** with **3+ years of professiona
   * *Tech:* LangGraph (StateGraph) · Claude 3.5 Sonnet · Docker Sandboxing · AST Taint Analysis · GitHub API
   * Stateful multi-agent swarm that decomposes security advisories, parses Python AST syntax trees, writes reproducible failing unit tests, generates minimal diff patches, validates execution in isolated Docker containers, and opens signed GitHub PRs with threat models.
 
+* **[Real-Time Multimodal Voice & Vision Agent with WebRTC](https://github.com/TarunKumarPardeshi/multimodal-realtime-voice-agent)**
+  * *Tech:* WebSockets / WebRTC · Voice Activity Detection (VAD) · Claude 3.5 Sonnet · FastAPI · AsyncIO
+  * Sub-300ms bidirectional multimodal assistant combining low-latency audio streaming, natural conversational barge-in interruption (<15ms cancellation), and live video frame diagnostic reasoning.
+
 * **[Enterprise GenAI Gateway on AWS Bedrock](https://github.com/TarunKumarPardeshi/genai-bedrock-enterprise-gateway)**
   * *Tech:* FastAPI · AWS Bedrock (Claude 3.5 Sonnet / Haiku / Titan) · Redis · FinOps Metering · Pydantic V2
   * High-performance enterprise LLM proxy featuring prompt injection interception (**OWASP LLM01**), regex PII scrubbing, sub-5ms Redis semantic caching (**cutting inference costs by 40%**), and per-tenant FinOps token attribution.
@@ -158,6 +162,10 @@ I am an **AI Engineer & GenAI Systems Architect** with **3+ years of professiona
   * Intelligent ticket ingestion and automated triage pipeline with automated runbook attachment, NLP severity classification, and CloudWatch alert enrichment, cutting manual MTTR by **35%**.
 
 ### 🛡️ AI Safety, Governance & Autonomous Self-Healing
+* **[Adversarial LLM Red-Teaming & Jailbreak Fuzzing Suite](https://github.com/TarunKumarPardeshi/adversarial-llm-redteam-evaluator)**
+  * *Tech:* Tree of Attacks (TAP) · PAIR Fuzzing · OWASP LLM01-LLM10 · NVIDIA NeMo Guardrails · Python
+  * Automated adversarial red-teaming and prompt injection fuzzer probing enterprise models against OWASP Top 10 for LLMs and NIST AI RMF, auto-generating hardened NeMo Guardrails defensive rules.
+
 * **[Cloud Infrastructure Drift Sentinel & Self-Healing](https://github.com/TarunKumarPardeshi/cloud-drift-sentinel-self-healing)**
   * *Tech:* AWS EventBridge · CloudTrail · AWS Lambda (Python) · Slack Block Kit · Terraform
   * Event-driven autonomous remediation engine that intercepts unauthorized changes, executes sub-2-second self-healing rollbacks, and broadcasts structured Slack incident notifications.
