@@ -145,6 +145,10 @@ I am an **AI Engineer & GenAI Systems Architect** with **3+ years of professiona
   * *Tech:* WebSockets / WebRTC · Voice Activity Detection (VAD) · Claude 3.5 Sonnet · FastAPI · AsyncIO
   * Sub-300ms bidirectional multimodal assistant combining low-latency audio streaming, natural conversational barge-in interruption (<15ms cancellation), and live video frame diagnostic reasoning.
 
+* **[Autonomous Agentic Text-to-SQL & Semantic Analytics Engine](https://github.com/TarunKumarPardeshi/agentic-text2sql-semantic-engine)**
+  * *Tech:* Enterprise Semantic Layer · AST Security Guardrails · Claude 3.5 Sonnet · FastAPI · SQLite/DuckDB
+  * Enterprise natural language data analytics agent featuring semantic schema catalog linking, AST-enforced read-only guardrails, automated error reflection self-correction, and executive data storytelling (**92.8% Spider accuracy**).
+
 * **[Enterprise GenAI Gateway on AWS Bedrock](https://github.com/TarunKumarPardeshi/genai-bedrock-enterprise-gateway)**
   * *Tech:* FastAPI · AWS Bedrock (Claude 3.5 Sonnet / Haiku / Titan) · Redis · FinOps Metering · Pydantic V2
   * High-performance enterprise LLM proxy featuring prompt injection interception (**OWASP LLM01**), regex PII scrubbing, sub-5ms Redis semantic caching (**cutting inference costs by 40%**), and per-tenant FinOps token attribution.
@@ -179,6 +183,10 @@ I am an **AI Engineer & GenAI Systems Architect** with **3+ years of professiona
   * Automated FinOps cost-anomaly detection engine monitoring cloud and AI API spending against rolling historical baselines, dispatching rich Slack alerts with actionable optimization advice.
 
 ### 🌐 High-Availability AI Serving Infrastructure
+* **[Distributed vLLM Serving & Speculative Decoding Engine](https://github.com/TarunKumarPardeshi/vllm-speculative-inference-accelerator)**
+  * *Tech:* vLLM · PagedAttention · Speculative Decoding · Continuous Batching · FastAPI · Docker
+  * High-throughput LLM serving engine delivering 2.65x generation speedup and 58% lower Time-to-First-Token (TTFT) by validating K draft tokens in parallel via PagedAttention virtual KV memory management.
+
 * **[Multi-Region Disaster Recovery Mesh for AI Workloads](https://github.com/TarunKumarPardeshi/multi-region-disaster-recovery-mesh)**
   * *Tech:* AWS Route 53 ARC · DynamoDB Global Tables · Terraform · Chaos Engineering
   * Automated dual-region active-active failover across `ca-central-1` and `us-east-1` with 5-region consensus quorum. Achieved **RTO < 5s** and **RPO = 0 data loss** during blackout drills.
