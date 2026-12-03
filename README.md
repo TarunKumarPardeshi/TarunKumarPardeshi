@@ -133,6 +133,10 @@ I am an **AI Engineer & GenAI Systems Architect** with **3+ years of professiona
 ## 🌟 Featured AI Engineering Projects
 
 ### 🤖 Core Generative AI & Agentic Systems
+* **[Agentic Episodic Memory OS](https://github.com/TarunKumarPardeshi/agentic-episodic-memory-os)**
+  * *Tech:* Hierarchical Tiered Memory · Ebbinghaus Temporal Decay · SQLite Lineage · FastAPI · Docker
+  * MemGPT-inspired long-term agent memory operating system combining Core Working RAM compaction, Episodic buffer consolidation, Ebbinghaus retention curves, and automated `(S,P,O)` contradiction lineage resolution.
+
 * **[Enterprise Hybrid GraphRAG & Multi-Hop Reasoning Engine](https://github.com/TarunKumarPardeshi/hybrid-graphrag-knowledge-engine)**
   * *Tech:* Neo4j (Cypher) · PostgreSQL pgvector · Claude 3.5 Sonnet · LangChain · Cohere Rerank · Ragas
   * Advanced GraphRAG engine combining relational subgraphs and 1536-dim vector embeddings with Reciprocal Rank Fusion (RRF), cross-encoder neural reranking, and an automated Ragas evaluation suite (**94.6% Faithfulness, 84.2% hallucination reduction**).
@@ -166,6 +170,10 @@ I am an **AI Engineer & GenAI Systems Architect** with **3+ years of professiona
   * Intelligent ticket ingestion and automated triage pipeline with automated runbook attachment, NLP severity classification, and CloudWatch alert enrichment, cutting manual MTTR by **35%**.
 
 ### 🛡️ AI Safety, Governance & Autonomous Self-Healing
+* **[Real-Time LLM Hallucination NLI Firewall & Judge Calibration](https://github.com/TarunKumarPardeshi/llm-hallucination-nli-firewall)**
+  * *Tech:* Claim Decomposition · NLI Verification · Circuit Breaker · Cohen's Kappa Calibration · FastAPI
+  * Claim-level groundedness firewall decomposing LLM responses into atomic claims, auditing numeric fidelity and polarity contradictions against retrieved contexts, enforcing `ALLOW`/`REDACT`/`BLOCK` policies, and calibrating judges via Cohen's Kappa.
+
 * **[Adversarial LLM Red-Teaming & Jailbreak Fuzzing Suite](https://github.com/TarunKumarPardeshi/adversarial-llm-redteam-evaluator)**
   * *Tech:* Tree of Attacks (TAP) · PAIR Fuzzing · OWASP LLM01-LLM10 · NVIDIA NeMo Guardrails · Python
   * Automated adversarial red-teaming and prompt injection fuzzer probing enterprise models against OWASP Top 10 for LLMs and NIST AI RMF, auto-generating hardened NeMo Guardrails defensive rules.
